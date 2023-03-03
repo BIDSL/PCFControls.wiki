@@ -2,7 +2,7 @@ Welcome to the PCF Controls wiki!
 
 I have created a bunch of PCF controls that help Power Platform users. 
 
-To know more about the controls, I have created a wiki page for each control for easy maintenance and accessibility.
+To know more about the controls, Please use the following links
 
 1. [Button Control](https://github.com/BIDSL/PCFControls/wiki/Button-Control)
 
